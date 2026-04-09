@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Francisco Oliveira</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Portfólio</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><button id="btn-tema">Escuro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SOBRE -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <img src="img/Foto JPG.png" alt="Foto de Francisco Oliveira">
+            <p>
+                Sou Francisco Oliveira, educador no Piauí, atuando em Joaquim Pires no CETI José Mendes Vasconcelos, contribuindo com dedicação para a formação de jovens e a transformação social por meio da educação.
+            </p>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+
+            <div class="projetos-container">
+
+                <article class="card-projeto">
+                    <h3>Projeto 01 - Robótica Educacional</h3>
+                    <p>Um blog virtual feito com HTML.</p>
+                    <a href="#">Ver no GitHub</a>
+                </article>
+
+                <article class="card-projeto">
+                    <h3>Projeto 02 - Cibersegurança</h3>
+                    <p>Um fórum de discussão feito com HTML.</p>
+                    <a href="#">Ver no GitHub</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <form action="#" method="post">
+
+                <div class="campo">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="msg">Mensagem:</label>
+                    <textarea id="msg"></textarea>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 - Desenvolvido por Francisco Oliveira</p>
+    </footer>
+
+    <script src="script1.js"></script>
+</body>
+</html>
